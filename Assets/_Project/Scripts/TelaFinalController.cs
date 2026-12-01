@@ -9,6 +9,9 @@ public class TelaFinalController : MonoBehaviour
     public TextMeshProUGUI txtSaldoFinal;
     public TextMeshProUGUI txtMedidoresFinais; // Caixa de texto grande para listar o relatório biológico
     public TextMeshProUGUI txtMensagemEducativa;
+    [Header("Estatísticas da Simulação")]
+public TextMeshProUGUI txtGanhoTotal;
+public TextMeshProUGUI txtRodadas;
 
     void Start()
     {
@@ -19,6 +22,8 @@ public class TelaFinalController : MonoBehaviour
         // Recupera os dados que salvamos no GameManager
         string perfil = PlayerPrefs.GetString("PerfilUsado", "JOVEM");
         float saldo = PlayerPrefs.GetFloat("SaldoFinal", 0f);
+        float ganho = PlayerPrefs.GetFloat("GanhoTotalFinal", 0f);
+int rodadas = PlayerPrefs.GetInt("TotalRodadasFinal", 0);
         
         float dopa = PlayerPrefs.GetFloat("DopaminaFinal", 50f);
         float sani = PlayerPrefs.GetFloat("SanidadeFinal", 70f);
@@ -30,6 +35,11 @@ public class TelaFinalController : MonoBehaviour
         // Altera os textos principais da tela
         txtPerfil.text = "PERFIL ANALISADO: " + perfil.ToUpper();
         txtSaldoFinal.text = "SALDO FINAL: R$ " + saldo.ToString("F2");
+        if (txtGanhoTotal != null)
+    txtGanhoTotal.text = "R$ " + ganho.ToString("F2");
+
+if (txtRodadas != null)
+    txtRodadas.text = rodadas.ToString();
 
         // Monta a lista com o estado da saúde mental do personagem
         txtMedidoresFinais.text = "ESTADO BIOLÓGICO FINAL:\n" +

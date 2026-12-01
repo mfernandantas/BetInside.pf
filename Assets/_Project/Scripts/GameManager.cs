@@ -1,4 +1,4 @@
-|
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -546,6 +546,8 @@ private bool simulacaoFinalizada = false;
         PlayerPrefs.SetFloat("FissuraFinal", fissura);
         PlayerPrefs.SetFloat("PercepcaoFinal", percepcao);
         PlayerPrefs.SetFloat("AtencaoFinal", atencao);
+        PlayerPrefs.SetInt("TotalRodadasFinal", totalRodadas);
+PlayerPrefs.SetFloat("GanhoTotalFinal", ganhoTotal);
 
         string perfilAtual =
             PlayerPrefs.GetString("PerfilUsuario", "Jovem");

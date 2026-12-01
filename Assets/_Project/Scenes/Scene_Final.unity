@@ -660,9 +660,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   txtPerfil: {fileID: 375008470}
-  txtSaldoFinal: {fileID: 0}
+  txtSaldoFinal: {fileID: 42507868}
   txtMedidoresFinais: {fileID: 270284953}
   txtMensagemEducativa: {fileID: 689970301}
+  txtGanhoTotal: {fileID: 1907045715}
+  txtRodadas: {fileID: 341583658}
 --- !u!1 &184181808
 GameObject:
   m_ObjectHideFlags: 0
@@ -1375,6 +1377,8 @@ MonoBehaviour:
   txtSaldoFinal: {fileID: 0}
   txtMedidoresFinais: {fileID: 270284953}
   txtMensagemEducativa: {fileID: 689970301}
+  txtGanhoTotal: {fileID: 0}
+  txtRodadas: {fileID: 0}
 --- !u!1 &395936486
 GameObject:
   m_ObjectHideFlags: 0
