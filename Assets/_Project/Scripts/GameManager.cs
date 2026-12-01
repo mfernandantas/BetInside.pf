@@ -1,4 +1,4 @@
-
+|
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -54,6 +54,11 @@ public class GameManager : MonoBehaviour
     private float saldo = 500f;
     private float valorAposta = 10f;
     private bool girando = false;
+    // Estatísticas da simulação
+private int totalRodadas = 0;
+private float ganhoTotal = 0f;
+private float tempoInicio;
+private bool simulacaoFinalizada = false;
 
     // Valores iniciais dos medidores
     private float dopamina = 30f;
@@ -73,6 +78,7 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
+        tempoInicio = Time.time;
         visualDopamina = dopamina;
         visualSanidade = sanidade;
         visualControle = controle;
@@ -349,9 +355,11 @@ public class GameManager : MonoBehaviour
 
     void AplicarResultado(int tipoResultado)
     {
+        totalRodadas++;
         if (tipoResultado == 0)
         {
             saldo += valorAposta * 2;
+            ganhoTotal += valorAposta * 2f;
 
             if (textoMensagem != null)
                 textoMensagem.text =
