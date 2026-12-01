@@ -52,15 +52,13 @@ public class TelaFinalController : MonoBehaviour
     }
 
     // Função para o botão NOVA SIMULAÇÃO
-    public void ReiniciarSimulacao()
-    {
-        SceneManager.LoadScene("Scene_Inicial");
-    }
+   public void ReiniciarSimulacao()
+{
+    SceneManager.LoadScene("Scene_Jogo");
+}
 
-    // Função para o botão SAIR
-    public void SairDoJogo()
-    {
-        Application.Quit();
-        Debug.Log("O jogo fechou com sucesso.");
-    }
+public void SairDoJogo()
+{
+    SceneManager.LoadScene("Scene_Inicial");
+}
 }
