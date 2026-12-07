@@ -76,12 +76,13 @@ private bool simulacaoFinalizada = false;
     private float visualPercepcao;
     private float visualAtencao;
 
-    void Start()
+ void Start()
 {
-    // Reiniciar valores a cada nova simulacao
+   
     saldo = 500f;
     valorAposta = 10f;
 
+  
     dopamina = 30f;
     sanidade = 30f;
     controle = 30f;
@@ -89,7 +90,7 @@ private bool simulacaoFinalizada = false;
     percepcao = 30f;
     atencao = 30f;
 
-    // Reiniciar valores visuais
+    
     visualDopamina = dopamina;
     visualSanidade = sanidade;
     visualControle = controle;
@@ -135,37 +136,12 @@ private bool simulacaoFinalizada = false;
     }
 
     void AtualizarSliderComCor(Slider slider, TMP_Text texto, float valor)
-    {
-        if (slider != null)
-            slider.value = valor / 100f;
+{
+    if (slider != null)
+        slider.value = valor / 100f;
 
-        if (texto != null)
-        {
-            texto.text = Mathf.RoundToInt(valor).ToString();
-
-            if (valor >= 70f)
-            {
-                texto.color = corVermelha;
-
-                if (slider != null && slider.fillRect != null)
-                    slider.fillRect.GetComponent<Image>().color = corVermelha;
-            }
-            else if (valor >= 45f)
-            {
-                texto.color = corAmarela;
-
-                if (slider != null && slider.fillRect != null)
-                    slider.fillRect.GetComponent<Image>().color = corAmarela;
-            }
-            else
-            {
-                texto.color = corVerde;
-
-                if (slider != null && slider.fillRect != null)
-                    slider.fillRect.GetComponent<Image>().color = corVerde;
-            }
-        }
-    }
+    // Mantem os nomes dos medidores sem substitui-los por numeros
+}
 
     void AtualizarBarrasImediatamente()
     {
