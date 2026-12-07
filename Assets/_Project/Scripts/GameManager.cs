@@ -32,14 +32,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float velocidadeBarras = 0.30f;
 
     [Header("Textos e Inputs")]
-public TMP_Text textoSaldo;
-public TMP_Text textoValorSaldo;
-public TMP_Text textoMensagem;
-public TMP_InputField inputValorAposta;
-
-[Header("Texto da Aposta Atual")]
-public TMP_Text textoAposta;
-public TMP_Text textoValorAposta;
+    public TMP_Text textoSaldo;
+    public TMP_Text textoMensagem;
+    public TMP_InputField inputValorAposta;
 
     [Header("Texto da Aposta Atual")]
     public TMP_Text textoAposta;
@@ -488,24 +483,27 @@ private bool simulacaoFinalizada = false;
 
     // ATUALIZAR APOSTA NA TELA
 
-  void AtualizarAposta()
-{
-    if (textoValorAposta != null)
+    void AtualizarAposta()
     {
-        textoValorAposta.text =
-            "R$ " + valorAposta.ToString("F2");
+        if (textoAposta != null)
+        {
+            textoAposta.text =
+                "APOSTA: R$ " + valorAposta.ToString("F2");
+        }
     }
-}
+
     // ATUALIZAR SALDO
 
-  void AtualizarSaldo()
-{
-    if (textoValorSaldo != null)
+    void AtualizarSaldo()
     {
-        textoValorSaldo.text =
-            "R$ " + saldo.ToString("F2");
+        if (textoSaldo != null)
+        {
+            textoSaldo.text =
+                "SALDO: R$ " + saldo.ToString("F2");
+        }
     }
-}
+
+    // SAIR
 
     public void ClicarSair()
     {
