@@ -77,25 +77,36 @@ private bool simulacaoFinalizada = false;
     private float visualAtencao;
 
     void Start()
+{
+    // Reiniciar valores a cada nova simulacao
+    saldo = 500f;
+    valorAposta = 10f;
+
+    dopamina = 30f;
+    sanidade = 30f;
+    controle = 30f;
+    fissura = 20f;
+    percepcao = 30f;
+    atencao = 30f;
+
+    // Reiniciar valores visuais
+    visualDopamina = dopamina;
+    visualSanidade = sanidade;
+    visualControle = controle;
+    visualFissura = fissura;
+    visualPercepcao = percepcao;
+    visualAtencao = atencao;
+
+    AtualizarBarrasImediatamente();
+    AtualizarSaldo();
+    AtualizarAposta();
+
+    if (textoMensagem != null)
     {
-        tempoInicio = Time.time;
-        visualDopamina = dopamina;
-        visualSanidade = sanidade;
-        visualControle = controle;
-        visualFissura = fissura;
-        visualPercepcao = percepcao;
-        visualAtencao = atencao;
-
-        AtualizarBarrasImediatamente();
-        AtualizarSaldo();
-        AtualizarAposta();
-
-        if (textoMensagem != null)
-        {
-            textoMensagem.text =
-                "BASTIDORES DA BET: Voce comeca com R$ 500,00 ficticios. Observe como cada giro afeta seus medidores cerebrais.";
-        }
+        textoMensagem.text =
+            "BASTIDORES DA BET: Voce comeca com R$ 500,00 ficticios. Observe como cada giro afeta seus medidores cerebrais.";
     }
+}
 
     void Update()
     {
