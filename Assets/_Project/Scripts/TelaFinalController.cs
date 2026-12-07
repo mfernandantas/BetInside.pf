@@ -33,8 +33,8 @@ int rodadas = PlayerPrefs.GetInt("TotalRodadasFinal", 0);
         float aten = PlayerPrefs.GetFloat("AtencaoFinal", 100f);
 
         // Altera os textos principais da tela
-        txtPerfil.text = "PERFIL ANALISADO: " + perfil.ToUpper();
-        txtSaldoFinal.text = "SALDO FINAL: R$ " + saldo.ToString("F2");
+        txtPerfil.text = "PERFIL ANALISADO:\n" + perfil.ToUpper();
+        txtSaldoFinal.text = "R$ " + saldo.ToString("F2");
         if (txtGanhoTotal != null)
     txtGanhoTotal.text = "R$ " + ganho.ToString("F2");
 
