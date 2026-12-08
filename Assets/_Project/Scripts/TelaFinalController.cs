@@ -91,4 +91,10 @@ public class TelaFinalController : MonoBehaviour
     {
         SceneManager.LoadScene("Scene_Inicial");
     }
+
+    // Botão RESPONDER PESQUISA
+    public void AbrirFormularioPesquisa()
+    {
+        Application.OpenURL("https://docs.google.com/forms/d/e/1FAIpQLSex4gOau7d0mIEw25oahWvglrF_axy46ZNnVoDh8G8fAagFFQ/viewform?usp=sharing&ouid=111376835027073871030");
+    }
 }
