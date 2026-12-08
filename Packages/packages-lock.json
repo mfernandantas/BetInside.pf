@@ -116,10 +116,14 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.burst": {
-      "version": "2.0.0",
+      "version": "1.8.29",
       "depth": 3,
-      "source": "builtin",
-      "dependencies": {}
+      "source": "registry",
+      "dependencies": {
+        "com.unity.mathematics": "1.2.1",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
     },
     "com.unity.collab-proxy": {
       "version": "2.13.6",
@@ -129,7 +133,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.collections": {
-      "version": "6.6.0",
+      "version": "6.5.0",
       "depth": 2,
       "source": "builtin",
       "dependencies": {
@@ -193,7 +197,7 @@
       "dependencies": {}
     },
     "com.unity.multiplayer.center": {
-      "version": "2.0.1",
+      "version": "1.0.1",
       "depth": 0,
       "source": "builtin",
       "dependencies": {
@@ -208,7 +212,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.test-framework": {
-      "version": "1.8.0",
+      "version": "1.7.0",
       "depth": 0,
       "source": "builtin",
       "dependencies": {
@@ -218,13 +222,14 @@
       }
     },
     "com.unity.test-framework.performance": {
-      "version": "6.6.0",
+      "version": "3.5.0",
       "depth": 3,
-      "source": "builtin",
+      "source": "registry",
       "dependencies": {
         "com.unity.test-framework": "1.1.33",
         "com.unity.modules.jsonserialize": "1.0.0"
-      }
+      },
+      "url": "https://packages.unity.com"
     },
     "com.unity.timeline": {
       "version": "6.6.0",
@@ -238,7 +243,7 @@
       }
     },
     "com.unity.ugui": {
-      "version": "2.6.0",
+      "version": "2.5.0",
       "depth": 0,
       "source": "builtin",
       "dependencies": {
